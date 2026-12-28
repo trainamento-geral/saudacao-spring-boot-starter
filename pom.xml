@@ -43,11 +43,13 @@
             <distributionManagement>
                 <repository>
                     <id>github</id>
-                    <url>https://maven.pkg.github.com/${env.PACKAGES_REPOSITORY}</url>
+                    <!--<url>https://maven.pkg.github.com/${env.PACKAGES_REPOSITORY}</url>-->
+                    <url>https://maven.pkg.github.com/trainamento-geral/saudacao-spring-boot-starter</url>
                 </repository>
                 <snapshotRepository>
                     <id>github</id>
-                    <url>https://maven.pkg.github.com/${env.PACKAGES_REPOSITORY}</url>
+                    <!--<url>https://maven.pkg.github.com/${env.PACKAGES_REPOSITORY}</url>-->
+                    <url>https://maven.pkg.github.com/trainamento-geral/saudacao-spring-boot-starter</url>
                 </snapshotRepository>
             </distributionManagement>
         </profile>
