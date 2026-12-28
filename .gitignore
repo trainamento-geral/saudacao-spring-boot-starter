@@ -1,0 +1,11 @@
+target/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.env
+settings-private.xml
+
+.m2-teste-remoto/
+settings.xml
